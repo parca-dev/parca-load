@@ -2,7 +2,7 @@ module github.com/parca-dev/parca-load
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	buf.build/gen/go/parca-dev/parca/connectrpc/go v1.21.1-20261023091517-a64d6177eb51.1
